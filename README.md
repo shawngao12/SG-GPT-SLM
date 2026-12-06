@@ -21,8 +21,10 @@ A small language model based on a multi-head self-attention Transformer architec
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/seangao1/SG-GPT-SLM.git
+   git clone https://github.com/shawngao12/SG-GPT-SLM.git
    cd SG-GPT-SLM
+
+   > **The training text is not included in this repository.** Put your own plain-text corpus in the repository root as `lord-of-the-rings-processed.txt` (the file name `Experiment.ipynb` reads), or change the file name in the notebook.
 
 2. **Run the training notebook**
 
